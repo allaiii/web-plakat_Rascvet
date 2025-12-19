@@ -1,0 +1,59 @@
+@keyframes spin {
+    from {
+        transform: rotate(0deg)
+    }
+
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+@keyframes blink {
+    50% {
+    opacity: 0;
+  }
+}
+
+@keyframes spin-scale {
+    0% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(180deg) scale(0.5);
+    }
+
+    100% {
+        transform: rotate(360deg) scale(1);
+    }
+}
+
+@keyframes rotate-blur {
+    from {
+    transform: rotate(0deg);
+    filter: blur(0.7vw);
+    }
+
+    to {
+    transform: rotate(360deg);
+    filter: blur(0.7vw);
+    }
+}
+
+@keyframes rotate-blur-hover {
+    0% {
+        transform: rotate(0deg);
+        filter: blur(0.7vw)
+    }
+
+    50% {
+        transform: rotate(360deg);
+        filter: blur(0.5vw);
+    }
+
+    100% {
+        transform: rotate(360deg);
+        filter: blur(0vw)
+    }
+}
+

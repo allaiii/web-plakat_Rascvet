@@ -1,0 +1,100 @@
+.titleFriend {
+    white-space: nowrap;
+    font-size: clamp(18px, 5vw, 100px);
+    font-weight: lighter;
+    margin: 0 auto 12%;
+    text-align: center;
+    background-color: #ffffff;
+    color: #231F20;
+    border-radius: 100px;
+    padding: 0.6%;
+    position: relative;
+}
+
+.circle {
+    width: 88%;
+    position: absolute;
+}
+
+.titleFriend {
+    position: relative;
+}
+
+.flowerFriendFirst {
+    width: 23.438%;
+    position: absolute;
+    bottom: -16.5%;
+    left: 13%;
+    animation: rotate-blur 12s linear infinite;
+}
+
+.flowerFriendFirst:hover {
+    animation: rotate-blur-hover 1s linear forwards;
+}
+
+.flowerFriendSecond {
+    width: 23.438%;
+    position: absolute;
+    bottom: -11%;
+    left: 39%;
+    animation: rotate-blur 12s linear infinite;
+}
+
+.flowerFriendSecond:hover {
+    animation: rotate-blur-hover 1s linear forwards;
+}
+
+.flowerFriendThird {
+    width: 23.438%;
+    position: absolute;
+    bottom: -16.5%;
+    left: 65%;
+    animation: rotate-blur 12s linear infinite;
+}
+
+.flowerFriendThird:hover {
+    animation: rotate-blur-hover 1s linear forwards;
+}
+
+.flowerFriendFirst:hover ~ .firstName {
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+    display: block;
+}
+
+.firstName {
+    position: absolute;
+    bottom: -15.5%;
+    left: 39%;
+    color: #231F20;
+    font-size: clamp(22px, 5vw, 100px);
+    opacity: 0;
+}
+
+.flowerFriendSecond:hover ~ .secondName {
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+
+.secondName {
+    position: absolute;
+    bottom: -15.5%;
+    left: 38.5%;
+    color: #231F20;
+    font-size: clamp(22px, 5vw, 100px);
+    opacity: 0;
+}
+
+.flowerFriendThird:hover ~ .thirdName {
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+
+.thirdName {
+    position: absolute;
+    bottom: -15.5%;
+    left: 39.5%;
+    color: #231F20;
+    font-size: clamp(22px, 5vw, 100px);
+    opacity: 0;
+}

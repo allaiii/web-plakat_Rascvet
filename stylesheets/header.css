@@ -1,0 +1,35 @@
+header {
+    text-align: center;
+    margin: 6%;
+}
+
+.flower_name {
+    font-size: clamp(24px, 10vw, 210px);
+    font-weight: lighter;
+    background-color: #D54042;
+    border-radius: 150px;
+    padding: 1% 4%;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+}
+
+.avatar {
+    position: absolute;
+    left: 15%;
+    width: 67%;
+    top: 3%;
+    animation: spin 10s linear infinite;
+}
+
+.when {
+    font-size: clamp(7px, 3vw, 50px);
+    background-color: #D54042;
+    border-radius: 100px;
+    display: inline-block;
+    padding: 0.7% 3%;
+    margin: 3%;
+    z-index: 2;
+    position: relative;
+}
+

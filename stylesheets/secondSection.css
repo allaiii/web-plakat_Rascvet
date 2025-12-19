@@ -1,0 +1,16 @@
+.title {
+    white-space: nowrap;
+    font-size: clamp(18px, 5vw, 100px);
+    font-weight: lighter;
+    margin: 0 auto 0;
+    text-align: center;
+    background-color: #D54042;
+    border-radius: 100px;
+    padding: 0.6%;
+}
+
+.chat {
+    margin: 8.125% 7.5%;
+    width: 86%;
+    animation: spin-scale 8s linear infinite;
+}

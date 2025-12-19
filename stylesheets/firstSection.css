@@ -1,0 +1,203 @@
+.friend {
+    margin: 56% 0 0 0;
+}
+
+.ask {
+    white-space: nowrap;
+    font-size: clamp(18px, 5vw, 100px);
+    font-weight: lighter;
+    margin: 0 auto 0;
+    text-align: center;
+    background-color: #D54042;
+    border-radius: 100px;
+    padding: 0.6%;
+}
+
+.answer {
+    display: flex;
+    flex-direction: row;
+    gap: 8.5%;
+    justify-content: center;
+    align-items: center;
+}
+
+.yes {
+    margin: 7% 0;
+    background-color: #D54042;
+    color: white;
+    border-radius: 50%;
+    padding: 5% 5%;
+    font-size: clamp(27px, 9vw, 84px);
+}
+
+.yes:hover {
+    animation: spin 2s linear infinite;
+}
+
+.no {
+    margin: 7% 0;
+    background-color: white;
+    color: #231F20;
+    border-radius: 50%;
+    padding: 5% 2%;
+    font-size: clamp(27px, 9vw, 84px);
+}
+
+.no:hover {
+    animation: spin 7s linear infinite;
+}
+
+.redFlowerFirst {
+    width: 14%;
+    flex-shrink: 0;
+    animation: blink 1s linear infinite;
+}
+
+.redFlowerSecond {
+    width: 10%;
+    flex-shrink: 0;
+    animation: blink 1s linear infinite;
+}
+
+.redFlowerThird {
+    width: 4.5%;
+    flex-shrink: 0;
+    animation: blink 1s linear infinite;
+}
+
+.redFlowerForth {
+    width: 3.9%;
+    flex-shrink: 0;
+    animation: blink 1s linear infinite;
+}
+
+.redFlowerFifth {
+    width: 2.9%;
+    flex-shrink: 0;
+    animation: blink 1s linear infinite;
+}
+
+.whiteFlowerFirst {
+    width: 14%;
+    flex-shrink: 0;
+    animation: blink 2s linear infinite;
+}
+
+.whiteFlowerSecond {
+    width: 10%;
+    flex-shrink: 0;
+    animation: blink 2s linear infinite;
+}
+
+.whiteFlowerThird {
+    width: 4.5%;
+    flex-shrink: 0;
+    animation: blink 2s linear infinite;
+}
+
+.whiteFlowerForth {
+    width: 3.9%;
+    flex-shrink: 0;
+    animation: blink 2s linear infinite;
+}
+
+.whiteFlowerFifth {
+    width: 2.9%;
+    flex-shrink: 0;
+    animation: blink 2s linear infinite;
+}
+
+@media all and (min-width: 320px) {
+    .redFlowerSecond,
+    .redFlowerThird,
+    .redFlowerForth,
+    .redFlowerFifth {
+        display: none;
+    }
+
+    .whiteFlowerSecond,
+    .whiteFlowerThird,
+    .whiteFlowerForth,
+    .whiteFlowerFifth {
+        display: none;
+    }
+}
+
+@media all and (min-width: 768px) {
+    .redFlowerSecond {
+        display: block;
+    }
+
+    .whiteFlowerSecond {
+        display: block;
+    }
+
+    .answer {
+    gap: 1%;
+    }
+
+    .no {
+    margin: 7% 0;
+    background-color: white;
+    color: #231F20;
+    border-radius: 50%;
+    padding: 5% 2.5%;
+    font-size: clamp(27px, 9vw, 84px);
+    }
+}
+
+@media all and (min-width: 1280px) {
+    .redFlowerThird,
+    .redFlowerForth,
+    .redFlowerFifth {
+        display: block;
+    }
+
+    .whiteFlowerThird,
+    .whiteFlowerForth,
+    .whiteFlowerFifth {
+        display: block;
+    }
+
+    .answer {
+    gap: 2%;
+    }
+
+    .yes {
+    margin: 12% 0;
+    background-color: #D54042;
+    color: white;
+    border-radius: 50%;
+    padding: 3.5% 3.5%;
+    font-size: clamp(64px, 5vw, 84px);
+    }
+
+    .redFlowerFirst {
+    width: 6.5%;
+    flex-shrink: 0;
+    }
+
+    .redFlowerSecond {
+    width: 5.5%;
+    flex-shrink: 0;
+    }
+
+    .no {
+    margin: 12% 0;
+    background-color: white;
+    color: #231F20;
+    border-radius: 50%;
+    padding: 3.5% 1.9%;
+    font-size: clamp(64px, 5vw, 84px);
+    }
+
+    .whiteFlowerFirst {
+    width: 6.5%;
+    flex-shrink: 0;
+    }
+
+    .whiteFlowerSecond {
+    width: 5.5%;
+    flex-shrink: 0;
+    }
+}
